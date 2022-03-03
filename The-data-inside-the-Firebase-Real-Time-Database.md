@@ -1,4 +1,3 @@
-# The data inside the database
 My website pulls five different types of data from the database, so this section of the explanation will be split into five subsections:
 
 1. My CV.
